@@ -1,0 +1,6 @@
+name: desearch
+functions:
+  search:
+    path: desearch.ts:search
+    command:
+      name: "Desearch: Search Web"

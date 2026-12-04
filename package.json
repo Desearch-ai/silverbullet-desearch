@@ -1,0 +1,19 @@
+{
+  "name": "silverbullet-desearch",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "24.16.0",
+    "npm": "11.13.0"
+  },
+  "scripts": {
+    "build": "plug-compile desearch.plug.yaml && node build-worker.mjs",
+    "check": "tsc --noEmit && node --check build-worker.mjs && node --check relay.mjs && node --check qa/serve.mjs"
+  },
+  "devDependencies": {
+    "@silverbulletmd/silverbullet": "3.0.0",
+    "typescript": "5.9.3"
+  }
+}
